@@ -9,7 +9,7 @@ Hi, I'm AMAM NAGA SAI NIKHIL
 
 
 Tech
-Python, REST API, Django, React, JavaScript, HTML/CSS, PostgreSQL, Git, Docker, Pytest, GitHub Actions
+Reactjs,Redux,Graphql,Lodash utilies,HTML4/5,CSS2/CSS3,JAVASCRIPT,JQUERY UI,JQUERY,JSON,BOOTSTRAP
 
 email:amamnikhil81@gmail.com
 
