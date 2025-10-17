@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**amamnikhil100/amamnikhil100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm AMAM NAGA SAI NIKHIL
+*UI Developer* — • React Js • Redux • Graphql • HTML4/5 • CSS2/CSS3  • JAVASCRIPT • JQUERY UI • BOOTSTRAP• •
 
-Here are some ideas to get you started:
+🔭 Current project: *Best Buy* (react js + nextjs + html+css)
+✅ I write tests with pytest and use GitHub Actions (CI)
+🌱 Learning: caching, async, system design basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+Tech
+Python, REST API, Django, React, JavaScript, HTML/CSS, PostgreSQL, Git, Docker, Pytest, GitHub Actions
+
+email:amamnikhil81@gmail.com
+
